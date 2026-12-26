@@ -9,5 +9,3 @@ A responsive personal portfolio built with HTML, CSS and JavaScript.
 ## Run
 Open `index.html` in a browser.
 
-## Live demo
-Add your GitHub Pages link here.
